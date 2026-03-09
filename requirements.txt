@@ -1,0 +1,4 @@
+torch>=2.5.0
+triton-windows>=3.0.0
+matplotlib
+tabulate
